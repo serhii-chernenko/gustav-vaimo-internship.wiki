@@ -3,14 +3,14 @@
 - Ticket: [HW1 - Add logo and favicon](https://github.com/users/serhii-chernenko/projects/2/views/1?pane=issue&itemId=42395599)
 - Staging: https://gustav-vaimo-internship.chernenko.work/
 - Call records (only for Vaimo users):
-- - [Magento 2 files structure and logo | Part 1](https://drive.google.com/file/d/1Hwj2jwd2-fn8QKl2ryo-I9Lk02dYr9kf/view)
-- - [Magento 2 files structure and logo | Part 2](https://drive.google.com/file/d/1sjNVanfTntUYBYKNI5Ih--YVuRKbOc9i/view)
-- - [Git workflow](https://drive.google.com/open?id=17vbhv9lxQk_r967xM3Q3XVwDzGBhjpI2)
+    - [Magento 2 files structure and logo | Part 1](https://drive.google.com/file/d/1Hwj2jwd2-fn8QKl2ryo-I9Lk02dYr9kf/view)
+    - [Magento 2 files structure and logo | Part 2](https://drive.google.com/file/d/1sjNVanfTntUYBYKNI5Ih--YVuRKbOc9i/view)
+    - [Git workflow](https://drive.google.com/open?id=17vbhv9lxQk_r967xM3Q3XVwDzGBhjpI2)
 - Adobe Commerce Documentation:
-- - [Create theme](https://developer.adobe.com/commerce/frontend-core/guide/themes/create-storefront/)
-- - [Themes inheritance](https://developer.adobe.com/commerce/frontend-core/guide/themes/inheritance/)
-- - [Add logo and change attributes](https://developer.adobe.com/commerce/frontend-core/guide/themes/create-storefront/#theme-logo)
-- - [Add favicon](https://developer.adobe.com/commerce/frontend-core/guide/themes/favicon/)
+    - [Create theme](https://developer.adobe.com/commerce/frontend-core/guide/themes/create-storefront/)
+    - [Themes inheritance](https://developer.adobe.com/commerce/frontend-core/guide/themes/inheritance/)
+    - [Add logo and change attributes](https://developer.adobe.com/commerce/frontend-core/guide/themes/create-storefront/#theme-logo)
+    - [Add favicon](https://developer.adobe.com/commerce/frontend-core/guide/themes/favicon/)
 - [YouTube video](https://youtu.be/XjwNW4G26Cw?si=XPi_YWfZXxj_6n7N)
 
 # Assets
