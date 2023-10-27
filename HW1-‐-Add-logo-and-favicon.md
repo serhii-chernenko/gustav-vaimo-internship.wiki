@@ -18,7 +18,8 @@
 <table>
 <thead>
 <tr>
-<th>Logo</th>
+<th>Logo Black</th>
+<th>Logo White</th>
 <th>Favicon</th>
 </tr>
 </thead>
@@ -26,6 +27,9 @@
 <tr>
 <td>
 <img src="https://github.com/serhii-chernenko/gustav-vaimo-internship/assets/28815318/7a78d033-dd6a-4a2a-ad34-9c9c4836c35d" width="100"/>
+</td>
+<td>
+<img src="https://github.com/serhii-chernenko/gustav-vaimo-internship/assets/28815318/42afd8e2-788e-4097-b7c4-397a2f095c47" width="100"/>
 </td>
 <td>
 <img src="https://github.com/serhii-chernenko/gustav-vaimo-internship/assets/28815318/84a7ad83-6986-48e3-92e1-a5aec7093a40" width="100">
