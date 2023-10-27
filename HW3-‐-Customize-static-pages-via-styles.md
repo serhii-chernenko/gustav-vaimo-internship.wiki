@@ -1,6 +1,6 @@
 # Links
 
-- Ticket: [HW2 - Customize theme via styles](https://github.com/users/serhii-chernenko/projects/2/views/1?pane=issue&itemId=42423149)
+- Ticket: [HW3 - Customize static pages via styles](https://github.com/users/serhii-chernenko/projects/2?pane=issue&itemId=42883381)
 - Staging: https://gustav-vaimo-internship.chernenko.work
 - [Grunt](https://github.com/serhii-chernenko/gustav-vaimo-internship/wiki/05.-Grunt)
 - Call records (only for Vaimo users):
