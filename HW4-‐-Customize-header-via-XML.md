@@ -1,6 +1,7 @@
 # Links
 
-* [Call record]() (only for Vaimo users)
+* [Issue](https://github.com/serhii-chernenko/gustav-vaimo-internship/issues/16)
+* [Call record](https://drive.google.com/file/d/1M5Yr5rp1u1R6y3wKMW4Gy5LAv61fjQTb/view) (only for Vaimo users)
 * [YouTube video](https://youtu.be/HF04gnRNLT0?si=icXwhsFTMzQ4YpkU)
 * [XML Guide](https://docs.google.com/document/d/1jl4r9L2QaXQIDDnW_6ftpqP4eDy0W8YbSp7q-rsgcZU/edit?usp=sharing) (only for Gustav)
 * [Adobe Commerce Docs](https://developer.adobe.com/commerce/frontend-core/guide/layouts/xml-instructions/)
