@@ -1,6 +1,6 @@
 # Links
 
-* [Wiki HW5](https://github.com/serhii-chernenko/gustav-vaimo-internship/issues/18)
+* [Wiki HW5](https://github.com/users/serhii-chernenko/projects/2?pane=issue&itemId=43733638)
 * Call records (only for Vaimo users)
     * https://drive.google.com/file/d/1M5Yr5rp1u1R6y3wKMW4Gy5LAv61fjQTb/view
     * https://drive.google.com/file/d/1wvF3ODU5WkqJP_FnsHcJw2PcPnsRJMCQ/view
