@@ -6,6 +6,7 @@
 * Call records (only for Vaimo users)
     * https://drive.google.com/file/d/1M5Yr5rp1u1R6y3wKMW4Gy5LAv61fjQTb/view
     * https://drive.google.com/file/d/1wvF3ODU5WkqJP_FnsHcJw2PcPnsRJMCQ/view
+    * https://drive.google.com/file/d/1vKCxioav8BEceAOIAj6uelRlKwNp9mDk/view
 * [YouTube video](https://youtu.be/HF04gnRNLT0?si=icXwhsFTMzQ4YpkU)
 * [XML Guide](https://docs.google.com/document/d/1jl4r9L2QaXQIDDnW_6ftpqP4eDy0W8YbSp7q-rsgcZU/edit?usp=sharing) (only for Gustav)
 * [Adobe Commerce Docs](https://developer.adobe.com/commerce/frontend-core/guide/layouts/xml-instructions/)
