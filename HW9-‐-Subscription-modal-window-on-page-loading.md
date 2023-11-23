@@ -35,6 +35,18 @@ Example:
 vendor/magento/module-theme/view/frontend/web/js/cookie-status.js
 ```
 
+## Validation
+
+Original file `'validation'`:
+```
+lib/web/mage/validation/validation.js
+```
+
+Example (find `isValid`):
+```
+vendor/magento/module-checkout/view/frontend/web/js/view/authentication.js
+```
+
 # Original subscription form
 
 Used in the footer. Enable hints to find the original one.
