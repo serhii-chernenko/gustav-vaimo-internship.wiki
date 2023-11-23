@@ -13,7 +13,7 @@
 
 ## Cookies
 
-Original file `'mage/cookies/`:
+Original file `'mage/cookies'`:
 ```
 lib/web/mage/cookies.js
 ```
