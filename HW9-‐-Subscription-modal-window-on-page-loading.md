@@ -1,5 +1,6 @@
 # Links
 
+* [Issue](https://github.com/serhii-chernenko/gustav-vaimo-internship/issues/29)
 * Call record (Not rendered yet) (only for Vaimo users)
 * YouTube videos:
     * [JS basic + jQuery widgets](https://youtu.be/jP-uzfVw8NE?t=4227&si=1ec9JxmCp30WwXgr)
